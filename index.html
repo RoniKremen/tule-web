@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>TULE - Centro de Entrenamiento | Villa Crespo</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:system-ui,-apple-system,sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:#fff;
+      line-height:1.6;
+    }
+
+    header{
+      height:90vh;
+      background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+      url("https://images.unsplash.com/photo-1571902943202-507ec2618e8f");
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      background:#25d366;
+      padding:14px 26px;
+      border-radius:10px;
+      color:#fff;
+      font-weight:bold;
+      text-decoration:none;
+    }
+
+    .btn img{ width:24px; }
+
+    section{
+      padding:80px 20px;
+      max-width:1100px;
+      margin:auto;
+      text-align:center;
+    }
+
+    h2{
+      margin-bottom:25px;
+      font-size:2rem;
+    }
+
+    /* planes */
+    .plans{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:25px;
+      border-radius:12px;
+    }
+
+    /* horarios simple */
+    .schedule-text{
+      font-size:1.2rem;
+      margin-top:15px;
+    }
+
+    /* FOTO GRANDE */
+    .ig-photo{
+      width:100%;
+      max-width:900px;
+      margin:40px auto 0;
+      border-radius:14px;
+      display:block;
+    }
+
+    iframe{
+      width:100%;
+      height:380px;
+      border:none;
+      border-radius:14px;
+    }
+
+    footer{
+      background:#000;
+      padding:30px;
+      text-align:center;
+    }
+
+    /* botones flotantes */
+    .social-btns{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .social-btns img{
+      width:60px;
+      height:60px;
+      transition:.2s;
+    }
+
+    .social-btns img:hover{
+      transform:scale(1.1);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>TULE - Centro de Entrenamiento</h1>
+    <p>Entrenamiento real. Comunidad real.</p>
+
+    <a class="btn"
+       href="https://wa.me/5491124095532?text=Hola!%20Estoy%20interesado%20en%20empezar%20a%20entrenar%20en%20Tule,%20se%20puede%20agendar%20una%20clase%20de%20prueba?"
+       target="_blank">
+      <img src="whatsapp-icon.png">
+      Escribinos por WhatsApp
+    </a>
+  </div>
+</header>
+
+<section>
+  <h2>Sobre nosotros</h2>
+  <p>
+    Centro de entrenamiento enfocado en CrossFit, entrenamiento funcional, running,
+    elongación, yoga, weightlifting y preparación HYROX.
+    Comunidad fuerte, clases dinámicas y coaches que te acompañan a superarte cada día.
+  </p>
+</section>
+
+<section>
+  <h2>Planes</h2>
+
+  <div class="plans">
+    <div class="card"><h3>8 clases</h3><p>$58.000</p></div>
+    <div class="card"><h3>Pase libre</h3><p>$65.000</p></div>
+    <div class="card"><h3>3 meses</h3><p>$185.000</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Horarios</h2>
+
+  <p class="schedule-text">
+    Lunes a Viernes: 7:00 – 22:00 <br>
+    Sábados: 9:00 – 14:00 <br>
+    Domingos: Cerrado
+  </p>
+
+  <!-- IMAGEN GRANDE -->
+  <img src="instagram-post.jpg" class="ig-photo" alt="Entrenamiento Tule">
+</section>
+
+<section>
+  <h2>Ubicación</h2>
+
+  <!-- mapa marcado por el negocio (no solo dirección) -->
+  <iframe
+    src="https://maps.google.com/maps?q=Tule%20Centro%20de%20Entrenamiento%20Villa%20Crespo&t=&z=16&output=embed">
+  </iframe>
+</section>
+
+<footer>
+  © 2026 Tule - Centro de Entrenamiento
+</footer>
+
+<div class="social-btns">
+
+  <a href="https://www.instagram.com/tule.caba/?hl=es" target="_blank">
+    <img src="instagram-icon.png" alt="Instagram">
+  </a>
+
+  <a href="https://wa.me/5491124095532?text=Hola!%20Estoy%20interesado%20en%20empezar%20a%20entrenar%20en%20Tule,%20se%20puede%20agendar%20una%20clase%20de%20prueba?"
+     target="_blank">
+    <img src="whatsapp-icon.png" alt="WhatsApp">
+  </a>
+
+</div>
+
+</body>
+</html>
